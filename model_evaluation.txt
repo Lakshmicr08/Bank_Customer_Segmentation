@@ -1,0 +1,9 @@
+BANK CUSTOMER SEGMENTATION REPORT
+---------------------------------
+Total Customers: 8950
+Number of Features: 17
+Autoencoder Epochs: 100
+Final Reconstruction Loss: 0.786511
+Number of Clusters: 4
+Silhouette Score: 0.5593
+Davies-Bouldin Score: 0.7144
