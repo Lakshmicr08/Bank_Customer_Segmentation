@@ -1,9 +1,29 @@
-BANK CUSTOMER SEGMENTATION REPORT
----------------------------------
+
+BANK CUSTOMER SEGMENTATION - MODEL EVALUATION
+--------------------------------------------
+
+Dataset Information:
 Total Customers: 8950
 Number of Features: 17
+
+Deep Learning Model: Autoencoder
 Autoencoder Epochs: 100
 Final Reconstruction Loss: 0.786511
+
+Machine Learning Model: K-Means Clustering
 Number of Clusters: 4
+
+Clustering Evaluation:
 Silhouette Score: 0.5593
 Davies-Bouldin Score: 0.7144
+
+Conclusion:
+The Autoencoder extracts meaningful features from customer data.
+K-Means clustering groups customers based on similar purchasing
+and transaction patterns.
+
+The Silhouette Score and Davies-Bouldin Score are used to
+evaluate the quality of customer clusters.
+
+The combined approach helps identify customer segments and
+understand customer purchasing behaviour.
