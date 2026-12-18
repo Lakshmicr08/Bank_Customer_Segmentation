@@ -12,7 +12,7 @@ st.set_page_config(
 )
 
 # Load Results
-file_path = "file_path = "customer_segments.csv""
+file_path = "customer_segments.csv"
 
 st.title("🏦 Bank Customer Segmentation")
 st.subheader("AI-Based Customer Behaviour Analysis")
