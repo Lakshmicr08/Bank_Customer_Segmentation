@@ -131,5 +131,5 @@ else:
 
     st.error(
         "Customer results file not found. "
-        "Please check outputs/customer_segments.csv"
+        "Please check customer_segment.csv"
     )
